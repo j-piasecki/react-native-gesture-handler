@@ -1,7 +1,0 @@
-version: 1
-build:
-  workspace: apps/expo-example/ios/ExpoExample.xcworkspace
-  scheme: ExpoExample
-steps:
-  - run: HUSKY=0 yarn install --immutable
-  - run: cd apps/expo-example && npx expo prebuild --platform ios --non-interactive
